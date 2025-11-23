@@ -5,7 +5,9 @@ import java.util.UUID;
 
 import br.com.entities.db.Avaliacao;
 import br.com.repositories.interfaces.IAvaliacaoRepository;
+import jakarta.enterprise.context.RequestScoped;
 
+@RequestScoped
 public class AvaliacaoRepository implements IAvaliacaoRepository{
 
 	@Override

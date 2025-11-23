@@ -1,5 +1,8 @@
 package br.com.repositories.interfaces;
 
-public interface ICursoRepository {
+import br.com.entities.db.Curso;
+import java.util.UUID;
 
+public interface ICursoRepository {
+    Curso buscarPorId(UUID idCurso);
 }

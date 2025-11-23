@@ -1,5 +1,8 @@
 package br.com.repositories.interfaces;
 
-public interface IAlunoRepository {
+import br.com.entities.db.Aluno;
+import java.util.UUID;
 
+public interface IAlunoRepository {
+    Aluno buscarPorId(UUID idAluno);
 }

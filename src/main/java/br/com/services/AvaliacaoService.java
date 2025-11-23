@@ -2,6 +2,7 @@ package br.com.services;
 
 import java.util.List;
 import java.util.UUID;
+import jakarta.enterprise.context.RequestScoped;
 
 import br.com.entities.db.Aluno;
 import br.com.entities.db.Curso;
@@ -14,6 +15,7 @@ import br.com.services.interfaces.IAvaliacaoService;
 import br.com.services.interfaces.ICursoService;
 import jakarta.inject.Inject;
 
+@RequestScoped
 public class AvaliacaoService implements IAvaliacaoService{
     
     @Inject
